@@ -1,1 +1,233 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
 
+  <title>PDF全文検索 | 複数のPDFを横断検索・スキャンPDFも自動OCR</title>
+
+  <meta name="description"
+        content="PDF全文検索は、複数のPDFを横断的に検索できるmacOS用アプリです。スキャンPDFの自動OCR、日本語の縦書き書籍、AND・OR検索に対応しています。">
+
+  <link rel="canonical"
+        href="https://tyforma.github.io/bookgrep/">
+
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont,
+                   "Helvetica Neue", "Hiragino Sans",
+                   sans-serif;
+      line-height: 1.8;
+      color: #333;
+      max-width: 800px;
+      margin: 40px auto;
+      padding: 0 24px;
+    }
+
+    h1, h2 { line-height: 1.4; }
+    h1 { margin-bottom: 12px; }
+
+    h2 {
+      margin-top: 36px;
+      border-bottom: 1px solid #ddd;
+      padding-bottom: 8px;
+    }
+
+    h3 {
+      margin-top: 24px;
+      margin-bottom: 8px;
+    }
+
+    p, li {
+      font-size: 16px;
+      line-height: 1.8;
+    }
+
+    li { margin-bottom: 6px; }
+    a { color: #1769aa; }
+
+    .lead {
+      font-size: 20px;
+      font-weight: 500;
+    }
+
+    .screenshot {
+      display: block;
+      width: 100%;
+      height: auto;
+      margin: 24px 0;
+    }
+
+    footer {
+      margin-top: 48px;
+      padding-top: 16px;
+      border-top: 1px solid #ddd;
+      font-size: 0.9em;
+      color: #666;
+    }
+  </style>
+</head>
+
+<body>
+
+  <p><a href="/">TY Forma トップページ</a></p>
+
+  <h1>PDF全文検索</h1>
+
+  <p class="lead">
+    大量のPDFの中から、読みたい箇所をすばやく見つける。
+  </p>
+
+  <p>
+    PDF全文検索は、PDF化された書籍や資料を
+    横断的に検索するためのmacOS用アプリです。
+  </p>
+
+  <p>
+    あらかじめPDFの文字情報を取得して索引を作成することで、
+    多数のPDFをまとめて検索できます。
+    スキャン画像で構成されたPDFも、自動的に文字認識を行うため、
+    事前にOCR処理を行う必要はありません。
+  </p>
+
+  <img class="screenshot" src="screenshot1.png"
+       alt="複数のPDFを対象とした全文検索">
+
+  <h2>主な特徴</h2>
+
+  <h3>複数のPDFを横断検索</h3>
+  <p>
+    PDFが保存されているフォルダを登録するだけで、
+    フォルダ内のPDFの索引を作成できます。
+    登録した書籍や資料を個別に開くことなく、
+    まとめて全文検索できます。
+  </p>
+
+  <h3>文字情報の取得方法を自動選択</h3>
+  <p>
+    PDFのページの構成や文字情報の取得状態に応じて、
+    PDFに含まれる文字情報の直接取得と、
+    macOS標準のOCRによる文字認識を自動的に切り替えます。
+  </p>
+  <p>
+    OCR処理済みのスキャンPDFについても、
+    必要に応じて改めて文字認識を行います。
+    日本語の縦書き書籍にも対応しています。
+  </p>
+
+  <h3>AND検索・OR検索</h3>
+  <p>
+    複数のキーワードを指定したAND検索・OR検索に
+    対応しています。
+    書籍名による検索や、検索対象の書籍を
+    絞り込んだ本文検索も可能です。
+  </p>
+
+  <h3>2種類の検索結果表示</h3>
+  <p>
+    検索結果は、ページ単位と全ヒット箇所の
+    2種類の表示方式から選択できます。
+    検索語の前後の文章が表示されるため、
+    PDFを開く前に内容を確認できます。
+  </p>
+
+  <img class="screenshot" src="screenshot2.png"
+       alt="全ヒット箇所の検索結果表示">
+
+  <h3>抽出テキストの表示・コピー</h3>
+  <p>
+    検索結果から、該当ページの抽出テキストを
+    別ウィンドウに表示できます。
+    表示されたテキストの選択やコピーにも対応しています。
+  </p>
+
+  <img class="screenshot" src="screenshot3.png"
+       alt="該当ページの抽出テキストの表示">
+
+  <h3>登録済み書籍の管理</h3>
+  <p>
+    登録済みの書籍を一覧で確認できます。
+    PDFの追加や更新にも対応し、
+    所在不明となった書籍の確認や、
+    不要になった索引の削除も行えます。
+  </p>
+
+  <h3>PDFBookViewerとの連携</h3>
+  <p>
+    無料のPDF閲覧アプリ
+    <a href="/pdfbookviewer/">PDFBookViewer</a>
+    と連携することで、
+    検索結果から該当するページを直接開くことができます。
+  </p>
+
+  <img class="screenshot" src="screenshot4.png"
+       alt="PDFBookViewerと連携した検索結果の閲覧">
+
+  <h2>使い方</h2>
+
+  <ol>
+    <li>PDFが保存されているフォルダを登録します。</li>
+    <li>PDFの文字情報が取得され、索引が作成されます。</li>
+    <li>検索欄にキーワードを入力して検索します。</li>
+  </ol>
+
+  <p>
+    詳しい操作方法は、アプリ内の「ヘルプ」メニューから
+    確認できます。
+  </p>
+
+  <h2>動作環境</h2>
+
+  <p>macOS 26.0以降</p>
+
+  <h2>利用料金</h2>
+
+  <p>
+    14日間、すべての機能を無料でお試しいただけます。
+  </p>
+
+  <p>
+    正式版：1,500円（買い切り）
+  </p>
+
+  <p>
+    正式版をご購入いただくと、
+    すべての機能を期間制限なく利用できます。
+    サブスクリプション方式ではありません。
+    無料試用期間終了後に自動的に課金されることもありません。
+  </p>
+
+  <h2>プライバシー</h2>
+
+  <p>
+    PDFの文字情報の取得、OCRによる文字認識、
+    索引の作成および検索は、すべてMac内で行われます。
+    PDFの内容や検索データを外部のサーバーへ
+    送信することはありません。
+  </p>
+
+  <p>
+    <a href="privacy.html">プライバシーポリシーを見る</a>
+  </p>
+
+  <h2>サポート</h2>
+
+  <p>
+    ご質問や不具合のご報告は、
+    以下のメールアドレスまでお寄せください。
+  </p>
+
+  <p>
+    <a href="mailto:tyforma.support@gmail.com">
+      tyforma.support@gmail.com
+    </a>
+  </p>
+
+  <p><a href="/">TY Forma公式サイト</a></p>
+
+  <footer>
+    <p>&copy; 2026 TY Forma</p>
+  </footer>
+
+</body>
+</html>
